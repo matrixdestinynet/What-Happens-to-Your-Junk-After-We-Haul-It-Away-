@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Happens to Your Junk? | Triple G's Eco-Friendly Journey in Redlands</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --gold-primary: #D4AF37;
+            --gold-secondary: #F4D03F;
+            --gold-light: #FFE87C;
+            --gold-dark: #B8860B;
+            --recycle-green: #27AE60;
+            --donate-blue: #3498DB;
+            --landfill-gray: #7F8C8D;
+            --dark-bg: #0a0a0a;
+            --card-bg: rgba(25, 25, 25, 0.92);
+            --text-light: #f5f5f5;
+            --text-muted: #aaa;
+        }
+        
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(39, 174, 96, 0.08) 0%, transparent 25%),
+                radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.08) 0%, transparent 25%),
+                repeating-linear-gradient(0deg, transparent, transparent 1px, rgba(20, 20, 20, 0.1) 1px, rgba(20, 20, 20, 0.1) 3px);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            position: relative;
+        }
+        
+        .transparency-badge {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--recycle-green), var(--donate-blue));
+            color: white;
+            font-weight: 700;
+            padding: 10px 30px;
+            border-radius: 50px;
+            margin-bottom: 25px;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 20px rgba(39, 174, 96, 0.3);
+            animation: badgePulse 3s infinite alternate;
+        }
+        
+        @keyframes badgePulse {
+            0% { box-shadow: 0 5px 20px rgba(39, 174, 96, 0.3); }
+            100% { box-shadow: 0 5px 30px rgba(39, 174, 96, 0.5); }
+        }
+        
+        .transparency-badge i {
+            margin-right: 10px;
+            font-size: 1.3rem;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--gold-primary) 0%, var(--recycle-green) 40%, var(--donate-blue) 70%, var(--gold-primary) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 5px 25px rgba(212, 175, 55, 0.2);
+            animation: titleShimmer 8s infinite linear;
+            background-size: 200% 200%;
+        }
+        
+        @keyframes titleShimmer {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            color: var(--text-muted);
+            max-width: 900px;
+            margin: 0 auto 40px;
+            line-height: 1.7;
+        }
+        
+        .gold-line {
+            height: 3px;
+            width: 400px;
+            background: linear-gradient(90deg, transparent, var(--gold-primary), var(--recycle-green), var(--donate-blue), var(--landfill-gray), var(--gold-primary), transparent);
+            margin: 30px auto;
+            border-radius: 3px;
+            opacity: 0.8;
+        }
+        
+        /* Stats Dashboard */
+        .stats-dashboard {
+            margin: 60px 0 80px;
+            background: linear-gradient(135deg, rgba(39, 174, 96, 0.1), rgba(25, 25, 25, 0.9));
+            border-radius: 20px;
+            padding: 40px;
+            border: 2px solid var(--recycle-green);
+        }
+        
+        .dashboard-title {
+            font-size: 2.2rem;
+            color: var(--gold-light);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .stat-item {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 4px solid var(--recycle-green);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .stat-amount {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--gold-primary);
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+        
+        .stat-note {
+            color: var(--text-muted);
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+        
+        /* Quick Links */
+        .quick-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 60px 0 80px;
+        }
+        
+        .link-card {
+            background: linear-gradient(145deg, rgba(212, 175, 55, 0.1), rgba(20, 20, 20, 0.9));
+            border-radius: 15px;
+            padding: 35px 30px;
+            text-align: center;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .link-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold-primary);
+            box-shadow: 0 15px 35px rgba(212, 175, 55, 0.15);
+        }
+        
+        .link-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+            transition: left 0.7s ease;
+        }
+        
+        .link-card:hover::before {
+            left: 100%;
+        }
+        
+        .link-icon {
+            font-size: 3rem;
+            color: var(--gold-primary);
+            margin-bottom: 20px;
+            transition: transform 0.5s ease;
+        }
+        
+        .link-card:hover .link-icon {
+            transform: scale(1.2) rotate(10deg);
+        }
+        
+        .link-title {
+            font-size: 1.5rem;
+            color: var(--gold-light);
+            margin-bottom: 15px;
+        }
+        
+        .link-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        /* Phone Call Button */
+        .phone-cta {
+            text-align: center;
+            margin: 50px 0;
+        }
+        
+        .phone-button {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--recycle-green), var(--gold-primary));
+            color: white;
+            font-weight: 700;
+            padding: 20px 40px;
+            border-radius: 50px;
+            font-size: 1.8rem;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(39, 174, 96, 0.4);
+            transition: all 0.4s ease;
+            animation: phonePulse 2s infinite;
+        }
+        
+        @keyframes phonePulse {
+            0% { transform: scale(1); box-shadow: 0 10px 30px rgba(39, 174, 96, 0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 15px 40px rgba(39, 174, 96, 0.6); }
+            100% { transform: scale(1); box-shadow: 0 10px 30px rgba(39, 174, 96, 0.4); }
+        }
+        
+        .phone-button:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(39, 174, 96, 0.7);
+        }
+        
+        .phone-button i {
+            margin-right: 15px;
+            font-size: 2rem;
+        }
+        
+        .phone-note {
+            color: var(--text-muted);
+            margin-top: 15px;
+            font-size: 1rem;
+        }
+        
+        /* Journey Timeline */
+        .journey-section {
+            margin: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            color: var(--gold-light);
+            margin-bottom: 50px;
+            font-weight: 300;
+        }
+        
+        .journey-timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .journey-timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 6px;
+            background: linear-gradient(to bottom, var(--gold-primary), var(--recycle-green), var(--donate-blue), var(--landfill-gray));
+            border-radius: 6px;
+            z-index: 1;
+        }
+        
+        .journey-step {
+            display: flex;
+            margin-bottom: 80px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .journey-step:nth-child(odd) {
+            flex-direction: row;
+        }
+        
+        .journey-step:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+        
+        .step-icon-container {
+            flex: 0 0 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        
+        .step-icon-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--gold-primary), var(--recycle-green));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 2rem;
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
+            z-index: 3;
+            animation: iconFloat 4s ease-in-out infinite;
+        }
+        
+        @keyframes iconFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .step-number {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: var(--dark-bg);
+            color: var(--gold-primary);
+            font-weight: 700;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid var(--gold-primary);
+        }
+        
+        .step-content {
+            flex: 1;
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 35px 30px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            margin: 0 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .step-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .step-title {
+            font-size: 1.8rem;
+            color: var(--gold-light);
+        }
+        
+        .step-location {
+            background: rgba(212, 175, 55, 0.2);
+            color: var(--gold-primary);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border: 2px solid var(--gold-primary);
+        }
+        
+        .step-desc {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-size: 1.05rem;
+        }
+        
+        .step-details {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            border-left: 4px solid var(--recycle-green);
+        }
+        
+        .details-title {
+            color: var(--gold-light);
+            font-weight: 600;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .details-title i {
+            margin-right: 10px;
+            color: var(--recycle-green);
+        }
+        
+        /* Sorting Facility */
+        .facility-section {
+            margin: 100px 0;
+        }
+        
+        .facility-box {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(25, 25, 25, 0.9));
+            border-radius: 20px;
+            padding: 50px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .facility-box::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+            z-index: -1;
+        }
+        
+        .facility-icon {
+            font-size: 4rem;
+            color: var(--gold-primary);
+            margin-bottom: 30px;
+            animation: spinSlow 20s linear infinite;
+        }
+        
+        @keyframes spinSlow {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .facility-title {
+            font-size: 2.2rem;
+            color: var(--gold-light);
+            margin-bottom: 25px;
+        }
+        
+        .facility-text {
+            color: var(--text-light);
+            line-height: 1.9;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            font-size: 1.1rem;
+        }
+        
+        .sorting-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .sorting-item {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid var(--recycle-green);
+        }
+        
+        .sorting-title {
+            color: var(--gold-light);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .sorting-title i {
+            margin-right: 10px;
+            color: var(--recycle-green);
+        }
+        
+        .sorting-desc {
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+        
+        /* Destination Map */
+        .destination-section {
+            margin: 100px 0;
+        }
+        
+        .destination-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .destination-card {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(25, 25, 25, 0.9));
+            border-radius: 15px;
+            padding: 35px 30px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.4s ease;
+        }
+        
+        .destination-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.2);
+        }
+        
+        .destination-icon {
+            font-size: 3rem;
+            color: var(--gold-primary);
+            margin-bottom: 25px;
+        }
+        
+        .destination-title {
+            font-size: 1.8rem;
+            color: var(--gold-light);
+            margin-bottom: 20px;
+        }
+        
+        .destination-list {
+            padding-left: 20px;
+            margin-bottom: 25px;
+        }
+        
+        .destination-list li {
+            margin-bottom: 12px;
+            color: var(--text-light);
+            position: relative;
+            padding-left: 10px;
+        }
+        
+        .destination-list li::before {
+            content: '•';
+            color: var(--recycle-green);
+            position: absolute;
+            left: -10px;
+            font-weight: bold;
+        }
+        
+        .destination-stats {
+            background: rgba(39, 174, 96, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+            border: 1px solid var(--recycle-green);
+        }
+        
+        .stats-amount {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--recycle-green);
+            margin-bottom: 5px;
+        }
+        
+        .stats-label {
+            color: var(--text-light);
+            font-size: 1rem;
+        }
+        
+        /* Trust Building Section */
+        .trust-section {
+            margin: 100px 0;
+        }
+        
+        .trust-box {
+            background: linear-gradient(135deg, rgba(52, 152, 219, 0.1), rgba(25, 25, 25, 0.9));
+            border-radius: 20px;
+            padding: 50px;
+            border: 1px solid rgba(52, 152, 219, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .trust-box::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(52, 152, 219, 0.05) 0%, transparent 70%);
+            z-index: -1;
+        }
+        
+        .trust-icon {
+            font-size: 4rem;
+            color: var(--donate-blue);
+            margin-bottom: 30px;
+        }
+        
+        .trust-title {
+            font-size: 2.2rem;
+            color: var(--gold-light);
+            margin-bottom: 25px;
+        }
+        
+        .trust-text {
+            color: var(--text-light);
+            line-height: 1.9;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+        
+        .trust-checklist {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border-left: 4px solid var(--donate-blue);
+        }
+        
+        .checklist-title {
+            color: var(--gold-light);
+            font-weight: 600;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .checklist-title i {
+            margin-right: 10px;
+            color: var(--donate-blue);
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 60px 20px;
+            margin-top: 80px;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            color: var(--text-muted);
+            position: relative;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 30px 0 40px;
+        }
+        
+        .footer-link {
+            color: var(--gold-light);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            padding: 12px 25px;
+            border-radius: 50px;
+            background: rgba(212, 175, 55, 0.05);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        
+        .footer-link:hover {
+            color: var(--gold-primary);
+            background: rgba(212, 175, 55, 0.1);
+            border-color: var(--gold-primary);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.1);
+        }
+        
+        .footer-link i {
+            margin-right: 10px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1100px) {
+            .journey-timeline::before {
+                left: 100px;
+            }
+            
+            .journey-step {
+                flex-direction: row !important;
+                margin-left: 100px;
+            }
+            
+            .step-icon-container {
+                flex: 0 0 80px;
+                margin-right: 30px;
+            }
+            
+            .step-content {
+                margin: 0;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .quick-links {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            .phone-button {
+                font-size: 1.5rem;
+                padding: 15px 30px;
+            }
+            
+            .stats-dashboard {
+                padding: 30px 20px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .journey-timeline::before {
+                left: 40px;
+            }
+            
+            .journey-step {
+                margin-left: 40px;
+                flex-direction: column !important;
+            }
+            
+            .step-icon-container {
+                margin-bottom: 20px;
+                margin-right: 0;
+            }
+            
+            .step-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .step-location {
+                margin-top: 10px;
+            }
+            
+            .destination-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .facility-box, .trust-box {
+                padding: 35px 25px;
+            }
+            
+            .sorting-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+        }
+        
+        /* Animation Classes */
+        .fade-in {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+        
+        .journey-section, .facility-section, .destination-section, .trust-section {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        /* Recycling Particles */
+        .recycle-particle {
+            position: fixed;
+            background-color: var(--recycle-green);
+            border-radius: 50%;
+            opacity: 0.3;
+            z-index: -1;
+        }
+        
+        /* Transparency Highlight */
+        .transparency-highlight {
+            background: linear-gradient(135deg, rgba(39, 174, 96, 0.2), rgba(25, 25, 25, 0.9));
+            border-radius: 15px;
+            padding: 25px;
+            margin: 40px 0;
+            border-left: 5px solid var(--recycle-green);
+            display: flex;
+            align-items: center;
+        }
+        
+        .transparency-icon {
+            font-size: 2.5rem;
+            color: var(--recycle-green);
+            margin-right: 25px;
+            flex-shrink: 0;
+        }
+        
+        .transparency-content h4 {
+            color: var(--gold-light);
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        
+        .transparency-content p {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+        
+        /* Journey Path Animation */
+        .journey-path {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            opacity: 0.1;
+        }
+        
+        .path-line {
+            stroke: var(--gold-primary);
+            stroke-width: 2;
+            fill: none;
+            stroke-dasharray: 10, 5;
+            animation: dash 20s linear infinite;
+        }
+        
+        @keyframes dash {
+            to {
+                stroke-dashoffset: 1000;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="transparency-badge">
+                <i class="fas fa-seedling"></i> Triple G's Transparent Process
+            </div>
+            <h1>What Happens to Your Junk After We Haul It Away?</h1>
+            <div class="gold-line"></div>
+            <p class="subtitle">Follow the complete journey of your items from your Redlands curb to their final destination. Discover how Triple G ensures responsible disposal, maximizes recycling, and builds community through donations.</p>
+        </header>
+        
+        <div class="stats-dashboard">
+            <h2 class="dashboard-title">Triple G's Redlands Impact Statistics</h2>
+            <p style="color: var(--text-muted); margin-bottom: 30px; line-height: 1.7; max-width: 800px; margin-left: auto; margin-right: auto; text-align: center;">Our commitment to responsible junk removal creates real environmental and community benefits right here in Redlands and the Inland Empire.</p>
+            
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-amount">70%</div>
+                    <div class="stat-label">Average Landfill Diversion</div>
+                    <div class="stat-note">Through recycling and donation efforts</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-amount">1000+</div>
+                    <div class="stat-label">Items Donated Monthly</div>
+                    <div class="stat-note">To local Redlands charities and families</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-amount">15+</div>
+                    <div class="stat-label">Local Partnerships</div>
+                    <div class="stat-note">With recycling centers and donation spots</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-amount">24-48 hrs</div>
+                    <div class="stat-label">Sorting & Processing</div>
+                    <div class="stat-note">From pickup to final destination</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="quick-links">
+            <div class="link-card" onclick="window.open('https://triplegredlands.com/', '_blank')">
+                <div class="link-icon">
+                    <i class="fas fa-truck-loading"></i>
+                </div>
+                <h3 class="link-title">Junk Removal</h3>
+                <p class="link-desc">Schedule your Redlands junk removal with Triple G. Experience our transparent, eco-friendly process from start to finish.</p>
+            </div>
+            
+            <div class="link-card" onclick="window.open('https://5-signs-it-s-time-to-call-a-profess.vercel.app/', '_blank')">
+                <div class="link-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3 class="link-title">Vercel App</h3>
+                <p class="link-desc">Explore our interactive junk journey map and environmental impact calculator on our Vercel-hosted application.</p>
+            </div>
+            
+            <div class="link-card" onclick="window.open('https://maps.app.goo.gl/BR8qGLyRwrhJPBvN6', '_blank')">
+                <div class="link-icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <h3 class="link-title">Find Me On Map</h3>
+                <p class="link-desc">Locate our Redlands facility and see the route your junk takes through our sorting process and onward to its destination.</p>
+            </div>
+            
+            <div class="link-card" onclick="window.open('https://docs.google.com/spreadsheets/d/1sGn64iRSjO4FnW6HeDcc5GSxuKp9IaqhFkEV1V9Jtow/edit?usp=sharing', '_blank')">
+                <div class="link-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3 class="link-title">Indexing</h3>
+                <p class="link-desc">Submit your junk removal details to track the environmental impact of your specific load through our processing system.</p>
+            </div>
+        </div>
+        
+        <div class="phone-cta">
+            <a href="tel:+19095285218" class="phone-button">
+                <i class="fas fa-phone-alt"></i> (909) 528-5218
+            </a>
+            <p class="phone-note">Call now to schedule your Redlands junk removal and receive a transparency report for your specific load</p>
+        </div>
+        
+        <section class="journey-section" id="journey">
+            <h2 class="section-title">The Complete Journey of Your Junk</h2>
+            <p style="text-align: center; color: var(--text-muted); max-width: 900px; margin: 0 auto 50px; line-height: 1.7; font-size: 1.1rem;">Every item we collect from your Redlands property follows a carefully managed path designed to maximize environmental responsibility and community benefit.</p>
+            
+            <div class="journey-timeline">
+                <div class="journey-step" id="step1">
+                    <div class="step-icon-container">
+                        <div class="step-icon-circle">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="step-number">1</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <h3 class="step-title">Collection at Your Redlands Property</h3>
+                            <div class="step-location">Your Location</div>
+                        </div>
+                        <p class="step-desc">Our professional team arrives at your Redlands home or business, carefully loads all unwanted items onto our specialized trucks. We handle everything with care, protecting your property while efficiently clearing your space. Every load is documented with a unique tracking ID that follows it through the entire journey.</p>
+                        
+                        <div class="step-details">
+                            <h4 class="details-title"><i class="fas fa-clipboard-check"></i> Initial Sorting Begins</h4>
+                            <p>Even at pickup, our trained crew begins the sorting process, separating obvious recyclables and donatable items from general waste. This initial separation increases efficiency at our facility.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="journey-step" id="step2">
+                    <div class="step-icon-container">
+                        <div class="step-icon-circle">
+                            <i class="fas fa-warehouse"></i>
+                        </div>
+                        <div class="step-number">2</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <h3 class="step-title">Arrival at Our Redlands Sorting Facility</h3>
+                            <div class="step-location">Triple G Facility</div>
+                        </div>
+                        <p class="step-desc">Your load arrives at our secure Redlands sorting facility within hours of collection. Here begins the detailed process of separating every item into specific categories: recyclables, donations, hazardous materials, and landfill-bound items. Our facility operates with a "zero assumption" policy—we examine every item individually.</p>
+                        
+                        <div class="step-details">
+                            <h4 class="details-title"><i class="fas fa-recycle"></i> Detailed Categorization</h4>
+                            <p>Items are sorted into over 20 specific categories including metals, plastics, electronics, textiles, furniture, appliances, construction materials, and household goods.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="journey-step" id="step3">
+                    <div class="step-icon-container">
+                        <div class="step-icon-circle">
+                            <i class="fas fa-recycle"></i>
+                        </div>
+                        <div class="step-number">3</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <h3 class="step-title">Recycling Processing</h3>
+                            <div class="step-location">Local Recycling Centers</div>
+                        </div>
+                        <p class="step-desc">All identified recyclables are transported to our partner facilities throughout the Inland Empire. Metals go to specialized scrap yards, electronics to certified e-waste processors, plastics and paper to material recovery facilities, and construction materials to appropriate recyclers. Each partner is vetted for ethical and effective recycling practices.</p>
+                        
+                        <div class="step-details">
+                            <h4 class="details-title"><i class="fas fa-industry"></i> Regional Partnerships</h4>
+                            <p>We work with over a dozen local recycling specialists including Inland Empire Metal Recycling, E-Waste Collective, and Green Wood Recycling to ensure materials are properly processed.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="journey-step" id="step4">
+                    <div class="step-icon-container">
+                        <div class="step-icon-circle">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <div class="step-number">4</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <h3 class="step-title">Donation to Local Communities</h3>
+                            <div class="step-location">Redlands Charities</div>
+                        </div>
+                        <p class="step-desc">Gently used furniture, appliances, clothing, and household items are cleaned, assessed, and delivered to our network of local charities. We prioritize Redlands organizations including Family Service Association of Redlands, Redlands Salvation Army, and Habitat for Humanity ReStore. Donation receipts are available upon request for tax purposes.</p>
+                        
+                        <div class="step-details">
+                            <h4 class="details-title"><i class="fas fa-heart"></i> Community Impact</h4>
+                            <p>Last year alone, Triple G donations helped furnish over 200 local households and provided essential items to families transitioning out of homelessness in the Redlands area.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="journey-step" id="step5">
+                    <div class="step-icon-container">
+                        <div class="step-icon-circle">
+                            <i class="fas fa-trash-alt"></i>
+                        </div>
+                        <div class="step-number">5</div>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-header">
+                            <h3 class="step-title">Responsible Landfill Disposal</h3>
+                            <div class="step-location">Permitted Facilities</div>
+                        </div>
+                        <p class="step-desc">Only items that cannot be recycled or donated—typically less than 30% of the original load—are transported to permitted, regulated landfills. We use facilities with environmental controls like methane capture systems and groundwater protection. Every landfill-bound load is carefully documented and minimized through our thorough sorting process.</p>
+                        
+                        <div class="step-details">
+                            <h4 class="details-title"><i class="fas fa-chart-line"></i> Reduction Commitment</h4>
+                            <p>We continuously work to reduce our landfill percentage through improved sorting techniques, expanded recycling partnerships, and finding new donation opportunities for challenging items.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="transparency-highlight">
+            <div class="transparency-icon">
+                <i class="fas fa-eye"></i>
+            </div>
+            <div class="transparency-content">
+                <h4>Complete Transparency for Redlands Customers</h4>
+                <p>Unlike most junk removal services, Triple G provides detailed documentation of what happens to your specific items. Upon request, we can provide a breakdown showing what percentage was recycled, donated, or sent to landfill, along with details about our partner organizations. This level of transparency builds exceptional trust with our Redlands community.</p>
+            </div>
+        </div>
+        
+        <section class="facility-section">
+            <div class="facility-box">
+                <div class="facility-icon">
+                    <i class="fas fa-sort-amount-down"></i>
+                </div>
+                <h3 class="facility-title">Inside Our Redlands Sorting Facility</h3>
+                <p class="facility-text">
+                    Our Redlands facility is where the magic happens. This dedicated space allows us to carefully process every load with the attention it deserves. Here's what happens during the critical sorting phase that determines each item's destiny.
+                </p>
+                
+                <div class="sorting-grid">
+                    <div class="sorting-item">
+                        <h4 class="sorting-title"><i class="fas fa-couch"></i> Furniture Assessment</h4>
+                        <p class="sorting-desc">Every piece of furniture is examined for structural integrity, cleaned if needed, and prepared for donation or disassembly for recycling.</p>
+                    </div>
+                    
+                    <div class="sorting-item">
+                        <h4 class="sorting-title"><i class="fas fa-tv"></i> Electronics Processing</h4>
+                        <p class="sorting-desc">Electronics are tested for functionality. Working devices are donated while non-working items are sent to certified e-waste recyclers.</p>
+                    </div>
+                    
+                    <div class="sorting-item">
+                        <h4 class="sorting-title"><i class="fas fa-box-open"></i> Hazardous Material Separation</h4>
+                        <p class="sorting-desc">Batteries, paints, chemicals, and other hazardous materials are isolated for specialized disposal following Redlands regulations.</p>
+                    </div>
+                    
+                    <div class="sorting-item">
+                        <h4 class="sorting-title"><i class="fas fa-weight"></i> Material Weighing & Tracking</h4>
+                        <p class="sorting-desc">Each category is weighed and recorded against your job number, creating the data for your personalized transparency report.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="destination-section">
+            <h2 class="section-title">Final Destinations in the Inland Empire</h2>
+            
+            <div class="destination-grid">
+                <div class="destination-card">
+                    <div class="destination-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3 class="destination-title">Recycling Centers</h3>
+                    <ul class="destination-list">
+                        <li>Inland Empire Metal Recycling (ferrous & non-ferrous metals)</li>
+                        <li>E-Waste Collective (electronics & computer components)</li>
+                        <li>Green Wood Recycling (lumber & yard waste processing)</li>
+                        <li>Redlands Recycling Center (paper, cardboard, plastics)</li>
+                        <li>Concrete & asphalt recyclers for construction materials</li>
+                    </ul>
+                    <div class="destination-stats">
+                        <div class="stats-amount">45-55%</div>
+                        <div class="stats-label">Average Recycling Rate</div>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="destination-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="destination-title">Donation Partners</h3>
+                    <ul class="destination-list">
+                        <li>Family Service Association of Redlands</li>
+                        <li>Redlands Salvation Army</li>
+                        <li>Goodwill of Southern California</li>
+                        <li>Habitat for Humanity ReStore</li>
+                        <li>Local homeless shelters & transitional housing</li>
+                        <li>Animal shelters (towels, blankets, bedding)</li>
+                    </ul>
+                    <div class="destination-stats">
+                        <div class="stats-amount">15-25%</div>
+                        <div class="stats-label">Average Donation Rate</div>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="destination-icon">
+                        <i class="fas fa-trash-alt"></i>
+                    </div>
+                    <h3 class="destination-title">Landfill Facilities</h3>
+                    <ul class="destination-list">
+                        <li>Only for items that cannot be recycled or donated</li>
+                        <li>Permitted facilities with environmental controls</li>
+                        <li>Methane capture systems where available</li>
+                        <li>Groundwater monitoring and protection</li>
+                        <li>Regularly audited for compliance</li>
+                    </ul>
+                    <div class="destination-stats">
+                        <div class="stats-amount">20-30%</div>
+                        <div class="stats-label">Average Landfill Rate</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="trust-section">
+            <div class="trust-box">
+                <div class="trust-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3 class="trust-title">Building Exceptional Trust in Redlands</h3>
+                <p class="trust-text">
+                    Transparency isn't just a buzzword for Triple G—it's the foundation of our relationship with the Redlands community. By showing exactly what happens to your junk, we build trust that goes beyond a simple transaction. Our open process demonstrates our commitment to environmental responsibility and community support.
+                </p>
+                
+                <div class="trust-checklist">
+                    <h4 class="checklist-title"><i class="fas fa-clipboard-list"></i> Your Trust Assurance Checklist</h4>
+                    <ul class="destination-list">
+                        <li>Request a transparency report for your specific load</li>
+                        <li>Receive donation receipts for tax deductions when applicable</li>
+                        <li>Tour our sorting facility by appointment (Redlands residents)</li>
+                        <li>Verify our partnerships with local charities and recyclers</li>
+                        <li>Check our environmental impact statistics regularly updated</li>
+                    </ul>
+                </div>
+                
+                <p class="trust-text" style="margin-top: 30px;">
+                    <strong>Community Verification:</strong> We encourage Redlands residents to visit our partner charities and recycling centers to see firsthand how their donated items are being used. Many of our donation partners welcome visitors and can show how community contributions make a difference.
+                </p>
+            </div>
+        </section>
+        
+        <div class="phone-cta" style="margin-top: 60px;">
+            <a href="tel:+19095285218" class="phone-button">
+                <i class="fas fa-phone-alt"></i> Schedule Your Transparent Removal: (909) 528-5218
+            </a>
+            <p class="phone-note">Experience the Triple G difference—request your personalized transparency report with every Redlands junk removal service</p>
+        </div>
+        
+        <footer>
+            <div class="footer-links">
+                <a href="https://triplegredlands.com/" target="_blank" class="footer-link">
+                    <i class="fas fa-truck-loading"></i> Junk Removal
+                </a>
+                <a href="https://5-signs-it-s-time-to-call-a-profess.vercel.app/" target="_blank" class="footer-link">
+                    <i class="fas fa-cloud"></i> Vercel App
+                </a>
+                <a href="https://maps.app.goo.gl/BR8qGLyRwrhJPBvN6" target="_blank" class="footer-link">
+                    <i class="fas fa-map-marked-alt"></i> Find Me On Map
+                </a>
+                <a href="https://docs.google.com/spreadsheets/d/1sGn64iRSjO4FnW6HeDcc5GSxuKp9IaqhFkEV1V9Jtow/edit?usp=sharing" target="_blank" class="footer-link">
+                    <i class="fas fa-database"></i> Indexing
+                </a>
+            </div>
+            <p style="margin-bottom: 15px;">Triple G Transparent Junk Removal &copy; 2023 | Redlands Eco-Friendly Processing</p>
+            <p style="font-size: 0.9rem; opacity: 0.7;">This transparency report reflects our standard processing procedures. Exact percentages may vary based on the composition of your specific load. All recycling and donation partners are located within the Inland Empire region, primarily serving Redlands and surrounding communities.</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Create animated recycling particles
+        function createRecyclingParticles() {
+            const particleContainer = document.createElement('div');
+            particleContainer.className = 'particle-container';
+            particleContainer.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                z-index: -1;
+            `;
+            document.body.appendChild(particleContainer);
+            
+            const recycleIcons = ['♻️', '🔄', '🌱', '🌍', '📦', '🚛', '🏭', '🤝'];
+            const colors = ['#27AE60', '#3498DB', '#D4AF37', '#2C3E50', '#E67E22'];
+            
+            for (let i = 0; i < 22; i++) {
+                const particle = document.createElement('div');
+                
+                // Random properties
+                const size = Math.random() * 30 + 20;
+                const posX = Math.random() * 100;
+                const startY = Math.random() * -50;
+                const icon = recycleIcons[Math.floor(Math.random() * recycleIcons.length)];
+                const color = colors[Math.floor(Math.random() * colors.length)];
+                const delay = Math.random() * 20;
+                const duration = Math.random() * 30 + 25;
+                const rotateStart = Math.random() * 360;
+                
+                particle.style.cssText = `
+                    position: absolute;
+                    width: ${size}px;
+                    height: ${size}px;
+                    left: ${posX}vw;
+                    top: ${startY}vh;
+                    font-size: ${size/2}px;
+                    color: ${color};
+                    opacity: ${Math.random() * 0.15 + 0.05};
+                    animation: floatRecycle ${duration}s linear ${delay}s infinite;
+                    transform: rotate(${rotateStart}deg);
+                    text-align: center;
+                    line-height: ${size}px;
+                `;
+                particle.textContent = icon;
+                
+                particleContainer.appendChild(particle);
+            }
+            
+            // Add CSS for recycle animation
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes floatRecycle {
+                    0% { 
+                        transform: translate(0, 0) rotate(${Math.random() * 360}deg); 
+                        opacity: 0.1;
+                    }
+                    25% { 
+                        transform: translate(${Math.random() * 50 - 25}px, 25vh) rotate(${Math.random() * 360}deg); 
+                        opacity: 0.2;
+                    }
+                    50% { 
+                        transform: translate(${Math.random() * 100 - 50}px, 50vh) rotate(${Math.random() * 360}deg); 
+                        opacity: 0.15;
+                    }
+                    75% { 
+                        transform: translate(${Math.random() * 50 - 25}px, 75vh) rotate(${Math.random() * 360}deg); 
+                        opacity: 0.1;
+                    }
+                    100% { 
+                        transform: translate(0, 100vh) rotate(${Math.random() * 360}deg); 
+                        opacity: 0;
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+        
+        // Interactive Transparency Report
+        function updateTransparencyReport() {
+            // This would be connected to actual data in a real implementation
+            console.log("Transparency report would show real data here");
+            
+            // For demo purposes, we'll simulate some data updates
+            const recyclingRate = Math.floor(Math.random() * 15) + 45; // 45-60%
+            const donationRate = Math.floor(Math.random() * 10) + 15; // 15-25%
+            const landfillRate = 100 - recyclingRate - donationRate;
+            
+            // Update stats display if elements exist
+            const recyclingElement = document.getElementById('recyclingRate');
+            const donationElement = document.getElementById('donationRate');
+            const landfillElement = document.getElementById('landfillRate');
+            
+            if (recyclingElement) recyclingElement.textContent = `${recyclingRate}%`;
+            if (donationElement) donationElement.textContent = `${donationRate}%`;
+            if (landfillElement) landfillElement.textContent = `${landfillRate}%`;
+        }
+        
+        // Scroll animation for sections
+        function animateOnScroll() {
+            const sections = document.querySelectorAll('.journey-section, .facility-section, .destination-section, .trust-section');
+            const windowHeight = window.innerHeight;
+            
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                
+                if (sectionTop < windowHeight - 100) {
+                    section.classList.add('fade-in');
+                }
+            });
+        }
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            createRecyclingParticles();
+            animateOnScroll();
+            
+            // Initial animation for first section
+            document.getElementById('journey').classList.add('fade-in');
+            
+            // Initialize transparency report
+            updateTransparencyReport();
+            
+            // Add click effects to link cards
+            document.querySelectorAll('.link-card').forEach(card => {
+                card.addEventListener('click', function() {
+                    this.style.transform = 'translateY(-10px) scale(0.98)';
+                    setTimeout(() => {
+                        this.style.transform = 'translateY(-10px) scale(1)';
+                    }, 150);
+                });
+            });
+            
+            // Add interactivity to journey steps
+            document.querySelectorAll('.journey-step').forEach(step => {
+                step.addEventListener('click', function() {
+                    // Scroll to the clicked step
+                    this.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    
+                    // Highlight the step temporarily
+                    this.style.boxShadow = '0 0 40px rgba(39, 174, 96, 0.5)';
+                    
+                    setTimeout(() => {
+                        this.style.boxShadow = '';
+                    }, 2000);
+                });
+            });
+            
+            // Add hover effect to destination cards
+            document.querySelectorAll('.destination-card').forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.zIndex = '10';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.zIndex = '1';
+                });
+            });
+            
+            // Create interactive transparency report viewer
+            const transparencyHTML = `
+                <div style="margin-top: 30px; background: rgba(0,0,0,0.3); padding: 25px; border-radius: 15px;">
+                    <h4 style="color: var(--gold-light); margin-bottom: 20px; text-align: center;">Sample Transparency Report</h4>
+                    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: center; margin-bottom: 20px;">
+                        <div style="text-align: center;">
+                            <div style="font-size: 2.5rem; font-weight: 800; color: var(--recycle-green);" id="recyclingRate">52%</div>
+                            <div style="color: var(--text-muted); margin-top: 5px;">Recycled</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="font-size: 2.5rem; font-weight: 800; color: var(--donate-blue);" id="donationRate">23%</div>
+                            <div style="color: var(--text-muted); margin-top: 5px;">Donated</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="font-size: 2.5rem; font-weight: 800; color: var(--landfill-gray);" id="landfillRate">25%</div>
+                            <div style="color: var(--text-muted); margin-top: 5px;">Landfill</div>
+                        </div>
+                    </div>
+                    <p style="color: var(--text-muted); text-align: center; font-size: 0.9rem;">This is a sample report. Your actual report will detail specific items and destinations based on your unique load composition.</p>
+                </div>
+            `;
+            
+            const transparencySection = document.querySelector('.transparency-highlight');
+            if (transparencySection) {
+                transparencySection.insertAdjacentHTML('afterend', transparencyHTML);
+            }
+        });
+        
+        window.addEventListener('scroll', animateOnScroll);
+    </script>
+</body>
+</html>
